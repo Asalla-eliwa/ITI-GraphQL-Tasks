@@ -1,0 +1,35 @@
+Task Two/
+├── models/           # هنحط فيها الـ User.js, Post.js
+├── config/           # ملف db.js للربط مع MongoDB
+├── .env              # عشان نشيل فيه الـ Connection String والـ Secret Key
+├── typeDefs.js
+├── resolvers.js
+└── index.js
+
+
+// {
+//   "name": "task-two",
+//   "version": "1.0.0",
+//   "type": "module", 
+//     "scripts": {
+//     "start": "node index.js"
+//   },
+//   "dependencies": {
+//     "@apollo/server": "^5.5.1",
+//     "bcryptjs": "^3.0.3",
+//     "dotenv": "^17.4.2",
+//     "graphql": "^16.14.0",
+//     "jsonwebtoken": "^9.0.3",
+//     "mongoose": "^9.6.2"
+//   }
+// }
+{
+  
+  "email": "asalla@test.com",
+  "password": "123"
+}
+
+{
+  "Authorization": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTA1ZmZkOGQyNDVhMjU5NjQ5MThhNGEiLCJpYXQiOjE3Nzg3NzgxODIsImV4cCI6MTc3ODg2NDU4Mn0.WogLb3aAD0DWkCHgaV4n3jWbJSnEQBZ3bpUqG4llVho"
+}
+"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTA1ZmZkOGQyNDVhMjU5NjQ5MThhNGEiLCJpYXQiOjE3Nzg3NzgxODIsImV4cCI6MTc3ODg2NDU4Mn0.WogLb3aAD0DWkCHgaV4n3jWbJSnEQBZ3bpUqG4llVho",
